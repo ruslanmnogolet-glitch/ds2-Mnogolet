@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="h1">Літо</h1>
+
+<p id="season">Літо — це найтепліша та найяскравіша пора року, яку з нетерпінням чекають як діти, так і дорослі. Це час довгих сонячних днів, відпочинку, подорожей та незабутніх емоцій.</p>
+<img id="myImage" src="літо.jpg" width="300px"><br><br>
+<button onclick="summer()">Літо</button>
+<button onclick="autumn()">Осінь</button>
+<button onclick="winter()">Зима</button>
+<button onclick="spring()">Весна</button>
+<script>
+    let heading1 = document.getElementById("h1");
+let season = document.getElementById("season")
+
+
+function winter(){
+  heading1.innerHTML = "Зима";
+  season.innerHTML = "Зима — це найдивовижніша та найхолодніша пора року, яка перетворює світ навколо на справжню казку. Земля вкривається пухнастою білою ковдрою зі снігу, а дерева одягають важкі пишні шати.";
+  heading1.style.color = "blue"; 
+  season.style.color = "darkblue"; 
+  document.body.style.backgroundColor = "lightblue"; 
+  document.getElementById("myImage").src = "зима.png";
+}
+function spring(){
+  heading1.innerHTML = "Весна";
+  season.innerHTML = "Весна — це час пробудження, коли природа оживає після зимового сну. Дні стають довшими і теплішими, а сонце все частіше пробивається крізь хмари. Земля вкривається першою зеленню, на деревах з'являються бруньки, а згодом і ніжні квіти. Повітря наповнюється свіжістю та співом птахів, які повертаються з теплих країв. Весна асоціюється з початком нового життя, легкістю, натхненням та цвітінням.";
+  heading1.style.color = "orange"; 
+  season.style.color = "green"; 
+  document.body.style.backgroundColor = "pink"; 
+document.getElementById("myImage").src = "весна.jpg";
+}
+function summer(){
+  heading1.innerHTML = "Літо";
+  season.innerHTML = "Літо — це найтепліша та найяскравіша пора року, яку з нетерпінням чекають як діти, так і дорослі. Це час довгих сонячних днів, відпочинку, подорожей та незабутніх емоцій.";
+  heading1.style.color = "green"; 
+  season.style.color = "red"; 
+  document.body.style.backgroundColor = "yellow"; 
+document.getElementById("myImage").src = "літо.jpg";
+}
+function autumn(){
+heading1.innerHTML = "Осінь";
+season.innerHTML = "Осінь — це особлива пора року, яка приносить із собою атмосферу спокою, затишку та легкої меланхолії. Після галасливого та спекотного літа природа поступово сповільнює свій ритм, готуючись до майбутнього зимового відпочинку.";
+  heading1.style.color = "brown"; 
+  season.style.color = "red"; 
+  document.body.style.backgroundColor = "orange"; 
+document.getElementById("myImage").src = "осінь.jpg";
+}
+
+</script>
+</body>
+</html>
